@@ -1,0 +1,31 @@
+@use './shared/styles/variables' as *;
+@use './shared/styles/dark' as *;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  background-color: var(--bg-section);
+  color: var(--text-color-default);
+}
+
+button {
+  cursor: pointer;
+  padding: var(--spacing-s) var(--spacing-m);
+  border-radius: var(--radius-m);
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--text-color-white);
+  transition: var(--transition-fast);
+}
+
+button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  box-sizing: border-box;
+}

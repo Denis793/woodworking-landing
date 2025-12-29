@@ -1,0 +1,21 @@
+:root.theme-dark,
+html.theme-dark,
+body.theme-dark,
+.theme-dark {
+  --primary-color: #5fb0ff;
+  --primary-color-hover: #3a8fe0;
+
+  --text-color-default: #e6eef8;
+  --text-color-light: #bcd3ee;
+  --text-color-white: #ffffff;
+
+  --bg-page: #071019;
+  --bg-header: #0b1220;
+  --bg-section: #071520;
+  --bg-card: #0b1722;
+
+  --border-color: rgba(255, 255, 255, 0.06);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
+  --hero-overlay: linear-gradient(135deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.45) 100%);
+}

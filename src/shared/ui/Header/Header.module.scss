@@ -1,0 +1,87 @@
+@use '../../styles/variables' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-m) var(--spacing-xl);
+  background-color: var(--bg-header);
+  color: var(--text-color-white);
+  box-shadow: var(--shadow-main);
+  z-index: 100;
+
+  h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  nav {
+    display: flex;
+    gap: var(--gap-m);
+    align-items: center;
+  }
+}
+
+.themeToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-s);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--text-color-white);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.navLink {
+  display: inline-block;
+  padding: var(--spacing-s) var(--spacing-m);
+  background-color: var(--primary-color);
+  color: var(--text-color-white);
+  text-decoration: none;
+  border-radius: var(--radius-m);
+  transition: var(--transition-fast);
+  font-weight: 500;
+
+  &:hover {
+    background-color: var(--primary-color-hover);
+  }
+}
+
+.cartLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: var(--spacing-s) var(--spacing-m);
+  background-color: var(--primary-color);
+  color: var(--text-color-white);
+  text-decoration: none;
+  border-radius: var(--radius-m);
+  font-size: 1.2rem;
+  transition: var(--transition-fast);
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--primary-color-hover);
+  }
+}
+
+.cartBadge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ffd700;
+  color: var(--bg-header);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 12px;
+}

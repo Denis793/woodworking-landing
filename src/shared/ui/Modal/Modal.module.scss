@@ -1,0 +1,89 @@
+@use '../../styles/variables' as *;
+
+.toast {
+  position: fixed;
+  top: var(--spacing-l);
+  right: var(--spacing-l);
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-m);
+  min-width: 300px;
+  box-shadow: var(--shadow-lg);
+  z-index: 1000;
+  animation: slideIn 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-m);
+
+  &.success {
+    border-left: none;
+    background: linear-gradient(135deg, #2ecc71 0%, rgba(46, 204, 113, 0.9) 100%);
+    color: white;
+  }
+
+  &.error {
+    border-left: none;
+    background: linear-gradient(135deg, #e74c3c 0%, rgba(231, 76, 60, 0.9) 100%);
+    color: white;
+  }
+
+  &.info {
+    border-left: none;
+    background: linear-gradient(135deg, #3498db 0%, rgba(52, 152, 219, 0.9) 100%);
+    color: white;
+  }
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-m);
+  flex: 1;
+}
+
+.icon {
+  font-size: 1.5rem;
+  font-weight: 700;
+  min-width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-color-default);
+}
+
+.message {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-color-default);
+  line-height: 1.4;
+}
+
+.close {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.7);
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+
+  &:hover {
+    color: white;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
